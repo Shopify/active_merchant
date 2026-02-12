@@ -1,0 +1,4 @@
+{
+  "remote.SSH.configFile": "${workspaceFolder}/.vscode/ssh-config",
+  "window.restoreWindows": "none"
+}
