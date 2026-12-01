@@ -1,3 +1,6 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+
 # Active Merchant
 [![Build Status](https://github.com/activemerchant/active_merchant/workflows/CI/badge.svg?branch=master)](https://github.com/activemerchant/active_merchant/actions?query=workflow%3ACI)
 [![Code Climate](https://codeclimate.com/github/activemerchant/active_merchant.svg)](https://codeclimate.com/github/activemerchant/active_merchant)
